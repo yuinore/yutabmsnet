@@ -11,6 +11,7 @@ import { Helmet } from "react-helmet";
 import "./Hello.css"
 import Footer from "./Footer"
 import MovieList from "./components/MovieList";
+import NotFound from "./components/NotFound";
 import News20251224 from "./articles/news/News20251224";
 import News20251231 from "./articles/news/News20251231";
 import News20260412 from './articles/news/News20260412';
@@ -504,12 +505,7 @@ function MainPage(): JSX.Element {
                   </div>
                 } />
 
-                <Route path="*" element={
-                  // Error??
-                  // <Navigate to="/" />
-
-                  <meta httpEquiv="refresh" content="0;URL=/" />
-                } />
+                <Route path="*" element={<NotFound />} />
               </Routes>
             </CSSTransition>
           </TransitionGroup>

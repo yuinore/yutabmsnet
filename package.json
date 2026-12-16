@@ -7,14 +7,15 @@
     "build": "cross-env NODE_ENV=production webpack --config tools/webpack/webpack.config.prod.js",
     "deploy": "yarn build && yarn gh-pages -d dist/",
     "lint": "eslint --ext .js,.jsx,.ts,.tsx src/",
-    "postbuild": "react-snap ; cp -R assets/ dist/"
+    "postbuild": "react-snap && cp -R assets/ dist/"
   },
   "reactSnap": {
     "puppeteerArgs": [
       "--no-sandbox"
     ],
     "include": ["/", "/secret"],
-    "source": "./dist"
+    "source": "./dist",
+    "skipThirdPartyRequests": true
   },
   "devDependencies": {
     "@marshallofsound/webpack-asset-relocator-loader": "^0.5.0",
