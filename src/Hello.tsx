@@ -214,6 +214,23 @@ function MainPage(): JSX.Element {
                   <div className="routing-container routing-container-root">
                     <h2>CDs</h2>
                     <div>
+                      <h3 id="noid">恋</h3>
+                      <div className="paragraph">
+                          <img src="/assets/images/noid_jacket_1024px.jpg" />
+                      </div>
+                      <div className="paragraph">￥200 @ M3-2026秋 O-04a</div>
+                      <h4>Tracklist</h4>
+                      <div className='paragraph'>
+                        01. 恋
+                        <br />
+                        02. 恋 (off vocal)
+                        <br />
+                        03. 恋 (Game Size)
+                        <br />
+                      </div>
+                    </div>
+                    <hr />
+                    <div>
                       <h3 id="the-blue-bird">The Blue Bird</h3>
                       <div className="paragraph">
                           <img src="/assets/images/hobak_jacket_768px.png" />
@@ -419,16 +436,28 @@ function MainPage(): JSX.Element {
                 <Route path="bms" element={
                   <div className="routing-container routing-container-root">
                     <h2>BMS</h2>
+                    <h3>恋</h3>
+                    <div className='paragraph'>
+                      BOF22 に参戦し、BMS を公開しました。<></>
+                      以下のページよりダウンロードできます。<></>
+                      <a href='https://manbow.nothing.sh/event/event.cgi?action=More_def&num=421&event=152' target='_blank'>
+                        https://manbow.nothing.sh/event/event.cgi?action=More_def&num=421&event=152
+                      </a>
+                    </div>
+                    <hr />
                     <h3>幸せの青い鳥 BMS Package</h3>
                     <div className="paragraph">
                       <a href="https://gift.yutabms.net/" target="_blank">特設サイトを開く</a>
                     </div>
+                    <hr />
                     <h3>white * cocoa</h3>
                     <div className="paragraph">
                       <NavLink to="/news/20251231">詳細を見る</NavLink>
                     </div>
+                    <hr />
                     <h3>All BMS List</h3>
                     <div className="paragraph">Under Construction...</div>
+                    <hr />
                     <h3>Download Links</h3>
                     <ul>
                       <li>
